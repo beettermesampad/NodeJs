@@ -17,3 +17,7 @@
 - Order of route matter a lot 
 - Install Postman app and make a workspace/collection > test API call
 - Write logc to handle GET, POST, DELETE API Calls and test them on postman
+- Expolore rouing and use of ?, + (), * in routes
+- Use of regex in routes /a/ , /.*fly$/
+- reading the query params in the routes
+- Reading the dynamic routes 
