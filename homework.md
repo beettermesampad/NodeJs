@@ -5,3 +5,15 @@
 - Listen a port 7777
 - write a request handlers for /test, /hello
 - Install nodemon and update scripts inside the package.json
+- What are dependencies
+- What is the use of "-g" while npm install
+- Difference between caret and tilde (^ vs ~)
+
+- Initialize git 
+- .git ignore
+- Create a remote repo in the git hub 
+- Push all code to remote origin 
+- Play with route and route extentions ex. /hello, / , hello/2, /xyz
+- Order of route matter a lot 
+- Install Postman app and make a workspace/collection > test API call
+- Write logc to handle GET, POST, DELETE API Calls and test them on postman
