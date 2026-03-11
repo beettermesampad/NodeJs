@@ -1,0 +1,7 @@
+- Create a repository
+- Initialize the Repo
+- Install Server
+- Create Server
+- Listen a port 7777
+- write a request handlers for /test, /hello
+- Install nodemon and update scripts inside the package.json
