@@ -21,3 +21,13 @@
 - Use of regex in routes /a/ , /.*fly$/
 - reading the query params in the routes
 - Reading the dynamic routes 
+
+- Multiple route handlers -play with code
+- nex()
+- next function and error along with res.send()
+- app.use("/route", rh [rh1, rh2], rh3)
+- What is middleware? Why do we need it.
+- How express JS basically handles request behind the scenes
+- app.all vs app.use
+- Write a dummy auth middleware for admin
+- Write a dummy auth middleware for all user route expect /user/login

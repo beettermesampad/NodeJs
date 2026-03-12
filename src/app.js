@@ -1,24 +1,21 @@
 const express = require('express');
 const app = express();
+const { authMiddleware } = require('./middlewares/auth');
 
 const port = 7777;
 
-app.get('/user', (req, res) => {
-  res.send('Hello World!');
+app.use('/admin', authMiddleware);
+
+app.use('/admin/getAllData', (req, res, next) => {
+  // logic of fatchibng data from database
+  res.send('All data from database');
+  
 });
 
-app.post('/user', (req, res) => {
-  res.send('Got a POST request');
+app.use('/admin/deleteUser', (req, res, next) => {
+  // logic of deleting user from database
+  res.send('delete user from database');
 });
-
-app.delete('/user', (req, res) => {
-  res.send('Got a DELETE request');
-});
-
-app.use("/test",(req, res) => {
-  res.send('Hello from the server! bro');
-});
-
 
 
 app.listen(port, () => {
