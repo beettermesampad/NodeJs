@@ -1,23 +1,32 @@
-const express = require('express');
+const express = require("express");
 const app = express();
-const { authMiddleware } = require('./middlewares/auth');
+const connectDB = require("./config/database");
+const User = require("./models/user");
 
-const port = 7777;
-
-app.use('/admin', authMiddleware);
-
-app.use('/admin/getAllData', (req, res, next) => {
-  // logic of fatchibng data from database
-  res.send('All data from database');
-  
+app.post("/signup", async (req, res) => {
+  const userObj = {
+    firstName: "Vitat",
+    lastName: "Kohli",
+    emailId: "sampad@gmail.com",
+    password: "sampad123",
+  };
+  // Creating a new instence of my user model
+  const user = new User(userObj);
+  try {
+    await user.save();
+    res.send("User added successfully!!");
+  } catch (error) {
+    res.status(400).send('Error while Saving' + error.message);
+  }
 });
 
-app.use('/admin/deleteUser', (req, res, next) => {
-  // logic of deleting user from database
-  res.send('delete user from database');
-});
-
-
-app.listen(port, () => {
-  console.log(`Example app listening at http://localhost:${port}`);
-});
+connectDB()
+  .then(() => {
+    console.log("Database Connacted");
+    app.listen(7777, () => {
+      console.log(`Example app listening at http://localhost:7777}`);
+    });
+  })
+  .catch((err) => {
+    console.err("Database connection faild");
+  });

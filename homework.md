@@ -23,7 +23,7 @@
 - Reading the dynamic routes 
 
 - Multiple route handlers -play with code
-- nex()
+- next()
 - next function and error along with res.send()
 - app.use("/route", rh [rh1, rh2], rh3)
 - What is middleware? Why do we need it.
@@ -31,3 +31,13 @@
 - app.all vs app.use
 - Write a dummy auth middleware for admin
 - Write a dummy auth middleware for all user route expect /user/login
+- Error handling using app.use("/", (err, req, res, next) =>{}); // wildcard error handel
+
+- Create a free cluster on MongoDB official website (Mongo Atlas)
+- Install mongoose library
+- Connect your application to the database "connection-url"/devTinder
+- Call the connectDB function and connect the database before starting application on 7777
+- Create a User Schema ans User Model
+- Create POST /signup API to add data to database 
+- Push some documents using API calls from postman
+- Error Handling using try, catch
